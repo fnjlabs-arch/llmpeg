@@ -23,11 +23,11 @@
     <a href="https://www.npmjs.com/package/@usex/llmpeg">
       <img src="https://img.shields.io/npm/v/@usex/llmpeg?style=flat-square&color=00DC82&label=npm" alt="npm version">
     </a>
-    <a href="https://github.com/ali-master/llmpeg/blob/master/LICENSE">
-      <img src="https://img.shields.io/github/license/ali-master/llmpeg?style=flat-square&color=00DC82" alt="license">
+    <a href="https://github.com/fnjlabs-arch/llmpeg/blob/master/LICENSE">
+      <img src="https://img.shields.io/github/license/fnjlabs-arch/llmpeg?style=flat-square&color=00DC82" alt="license">
     </a>
-    <a href="https://github.com/ali-master/llmpeg">
-      <img src="https://img.shields.io/github/stars/ali-master/llmpeg?style=flat-square&color=00DC82" alt="github stars">
+    <a href="https://github.com/fnjlabs-arch/llmpeg">
+      <img src="https://img.shields.io/github/stars/fnjlabs-arch/llmpeg?style=flat-square&color=00DC82" alt="github stars">
     </a>
   </p>
 </div>
@@ -438,7 +438,7 @@ sudo apt-get install wl-clipboard
 
 ```bash
 # Clone repository
-git clone https://github.com/ali-master/llmpeg
+git clone https://github.com/fnjlabs-arch/llmpeg
 cd llmpeg
 
 # Install dependencies
@@ -522,10 +522,11 @@ MIT © [Ali Torki](https://github.com/ali-master)
 
 <div align="center">
   <p>
-    <sub>Built with ❤️ by <a href="https://github.com/ali-master" target="_blank">Ali Torki</a>, for developers. Happy encoding! 🎬</sub>
+    <sub>Built with ❤️ by <a href="https://github.com/ali-master" target="_blank">Ali Torki</a>, for developers. Happy encoding! 🎬</sub><br>
+    <sub>Powered by SadSha</sub>
   </p>
   <p>
-    <a href="https://github.com/ali-master/llmpeg">⭐ Star us on GitHub</a> •
+    <a href="https://github.com/fnjlabs-arch/llmpeg">⭐ Star us on GitHub</a> •
     <a href="https://linkedin.com/in/alitorki">🐦 Follow on Linkedin</a>
   </p>
 </div>

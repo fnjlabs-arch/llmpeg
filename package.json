@@ -34,20 +34,20 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ali-master/llmpeg.git"
+    "url": "https://github.com/fnjlabs-arch/llmpeg.git"
   },
   "bugs": {
-    "url": "https://github.com/ali-master/llmpeg/issues"
+    "url": "https://github.com/fnjlabs-arch/llmpeg/issues"
   },
-  "homepage": "https://github.com/ali-master/llmpeg#readme",
-  "logo": "https://raw.githubusercontent.com/ali-master/llmpeg/master/assets/logo.svg",
+  "homepage": "https://github.com/fnjlabs-arch/llmpeg#readme",
+  "logo": "https://raw.githubusercontent.com/fnjlabs-arch/llmpeg/master/assets/logo.svg",
   "engines": {
     "node": ">=18.0.0",
     "bun": ">=1.0.0",
     "npm": ">=8.0.0"
   },
   "scripts": {
-    "prebuild": "bunx rimraf dist",
+    "prebuild": "bun x rimraf dist",
     "build": "bun run build:main && bun run build:cli && bun run build:dts",
     "build:dts": "tsc --emitDeclarationOnly --declaration --noEmit false --outDir dist --project ./tsconfig.json",
     "build:main": "bun build src/index.ts --outdir dist --target node --format esm --minify",
@@ -65,7 +65,7 @@
     "format": "prettier --write \"**/*.ts\"",
     "lint": "eslint \"src/**/*.ts\"",
     "lint:fix": "eslint \"src/**/*.ts\" --fix",
-    "preinstall": "bunx only-allow bun"
+    "preinstall": "bun x only-allow bun"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^4.13.2",

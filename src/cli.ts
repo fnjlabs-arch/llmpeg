@@ -1478,7 +1478,8 @@ ${vice(
 )}
 
 Author: Ali Torki
-Github: https://github.com/ali-master/llmpeg
+Github: https://github.com/fnjlabs-arch/llmpeg
+Powered by SadSha
 `);
 
 // Check if any API key is configured
